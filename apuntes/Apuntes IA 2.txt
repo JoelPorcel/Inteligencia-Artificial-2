@@ -1,0 +1,12 @@
+Apuntes IA 2
+
+
+fecha:02/03/2026
+
+convulsion, multiplicar una matriz por los valroes de un kernel.
+
+un filtro (kernel) ideal es 3x3 o 5x5, estos tienen que ser muchos no solo uno
+
+concepto de padin, agregar 0 alrededor de la matriz de la imagen
+
+concepto straid, saltos que se da para recorrer la matriz 
