@@ -1,0 +1,7 @@
+dropout: 0.35
+n_embd: 64
+n_heads: 4
+n_input: 40
+n_layers: 3
+num_classes: 13
+seq_len: 100
